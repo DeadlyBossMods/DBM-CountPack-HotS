@@ -1,5 +1,8 @@
 package-as: DBM-CountPack-HotS
 enable-nolib-creation: no
 
+required-dependencies:
+  - deadly-boss-mods
+
 move-folders:
   DBM-CountPack-HotS/DBM-CountPack-HotS: DBM-CountPack-HotS
